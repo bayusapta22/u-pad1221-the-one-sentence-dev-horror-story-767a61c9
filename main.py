@@ -10,7 +10,7 @@ import stat
 
 STORY = (
     "On Friday night I deployed to production with no backup, and as the "
-    "database died the only copy of the rollback plan was in the chat of "
+    "database died I realized the only rollback plan was in the head of "
     "the engineer who had just quit."
 )
 
